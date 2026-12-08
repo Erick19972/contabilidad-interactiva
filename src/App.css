@@ -1,0 +1,90 @@
+.encabezado {
+  padding: 20px clamp(20px, 5vw, 64px);
+  background: #163b36;
+  color: #fff;
+}
+
+.encabezado h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.distribucion {
+  display: grid;
+  grid-template-columns: minmax(260px, 340px) minmax(0, 1fr);
+  align-items: start;
+  gap: 24px;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.menu,
+.contenido {
+  background: #fff;
+  border: 1px solid #dbe5e1;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.menu summary {
+  cursor: pointer;
+  color: #245b51;
+}
+
+.menu summary strong {
+  display: block;
+  margin-top: 6px;
+}
+
+.menu ol {
+  margin: 16px 0 0;
+  padding-left: 24px;
+}
+
+.menu li + li {
+  margin-top: 4px;
+}
+
+.menu button {
+  width: 100%;
+  padding: 9px 10px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.menu button:hover,
+.menu button[aria-current='true'] {
+  background: #e3f1ed;
+}
+
+.menu button[aria-current='true'] {
+  color: #174b41;
+  font-weight: 700;
+}
+
+.referencia {
+  margin: 0 0 8px;
+  color: #245b51;
+  font-weight: 600;
+}
+
+.contenido h2 {
+  margin: 0 0 12px;
+}
+
+.contenido p:last-child {
+  margin-bottom: 0;
+  line-height: 1.6;
+}
+
+@media (max-width: 720px) {
+  .distribucion {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+}
